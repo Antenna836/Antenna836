@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hello world, I'm Antenna836 ⌨️
 
-<!--
-**Antenna836/Antenna836** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security engineer · Building CLI tools
 
-Here are some ideas to get you started:
+> Computer science student | Java & Kotlin. Diving into Scala. Enjoys basketball and cycling. Native Korean, fluent Norwegian.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do outside of code?**
+Loves drones and climbing. Collecting hobbies faster than time.
+
+**What do you do?**
+I'm a security engineer. I break things, then fix them. Based in Dusseldorf.
+
+**What do you work with?**
+R, PHP, Haskell, C++, OCaml.
+
+_Thanks for reading — feel free to look around._
